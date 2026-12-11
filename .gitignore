@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Dashboard runtime exports
+06_Dashboard/session_export.csv
+06_Dashboard/session_report.html
+
+# MATLAB
+*.asv
+*.autosave
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.vscode/
+.idea/
+
+# Large scratch archives
+*.zip
+*.mp4
